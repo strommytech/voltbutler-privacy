@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voltbutler – Datenschutzerklärung</title>
+<style>
+  /* No web fonts: the page loads nothing from other servers (a font from Google Fonts would send
+     every visitor's IP address to Google). */
+  :root {
+    --bg: #ffffff;
+    --bg-tint: #f0f6ff;
+    --text: #111827;
+    --text-sec: #4b5563;
+    --text-muted: #6b7280;
+    --accent: #1565C0;
+    --accent-light: #dbeafe;
+    --border: #e5e7eb;
+    --radius: 8px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0f172a;
+      --bg-tint: #1e2d45;
+      --text: #f1f5f9;
+      --text-sec: #94a3b8;
+      --text-muted: #8391a7;
+      --accent: #60a5fa;
+      --accent-light: #1e3a5f;
+      --border: #1e293b;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0f172a;
+    --bg-tint: #1e2d45;
+    --text: #f1f5f9;
+    --text-sec: #94a3b8;
+    --text-muted: #8391a7;
+    --accent: #60a5fa;
+    --accent-light: #1e3a5f;
+    --border: #1e293b;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    font-size: 16px;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+  .header {
+    background: #1565C0;
+    padding: 48px 24px 40px;
+    text-align: center;
+  }
+  .header-label {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.7);
+    margin-bottom: 10px;
+  }
+  .header h1 {
+    font-size: clamp(22px, 5vw, 32px);
+    font-weight: 600;
+    color: #fff;
+    text-wrap: balance;
+    line-height: 1.25;
+  }
+  .header-date {
+    margin-top: 10px;
+    font-size: 13px;
+    color: rgba(255,255,255,0.7);
+  }
+  .container {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 0 20px 80px;
+  }
+  .intro {
+    background: var(--bg-tint);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 var(--radius) var(--radius) 0;
+    padding: 20px 24px;
+    margin: 40px 0 48px;
+    font-size: 15px;
+    color: var(--text-sec);
+    line-height: 1.7;
+  }
+  .section { margin: 48px 0; }
+  .section-label {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 10px;
+  }
+  h2 {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 16px;
+    text-wrap: balance;
+    line-height: 1.35;
+  }
+  h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text);
+    margin: 24px 0 8px;
+  }
+  p { color: var(--text-sec); margin-bottom: 14px; }
+  p:last-child { margin-bottom: 0; }
+  ul {
+    color: var(--text-sec);
+    padding-left: 20px;
+    margin-bottom: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .service-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 14px;
+  }
+  .service-item {
+    background: var(--bg-tint);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+  }
+  .service-name { font-weight: 600; color: var(--text); font-size: 15px; }
+  .service-desc { font-size: 14px; color: var(--text-sec); margin-top: 4px; line-height: 1.6; }
+  .service-desc b { font-weight: 600; color: var(--text); }
+  .divider { border: none; border-top: 1px solid var(--border); margin: 0; }
+  a { color: var(--accent); text-decoration: none; overflow-wrap: anywhere; }
+  a:hover, a:focus-visible { text-decoration: underline; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+  .contact-box {
+    background: var(--bg-tint);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px 24px;
+  }
+  .contact-box strong { color: var(--text); }
+  .footer {
+    text-align: center;
+    padding: 32px 24px;
+    font-size: 13px;
+    color: var(--text-muted);
+    border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-label">Voltbutler</div>
+  <h1>Datenschutzerklärung<br><span style="font-weight:300;opacity:.8">Privacy Policy</span></h1>
+  <div class="header-date">Zuletzt aktualisiert · Last updated: 23. Dezember 2026</div>
+</div>
+
+<div class="container">
+
+  <div class="intro">
+    Voltbutler ist eine inoffizielle App, mit der du dein Hyundai-Fahrzeug über den Bluelink-Dienst von Hyundai fernsteuerst und optional Live-Werte über einen Bluetooth-OBD-Adapter anzeigst. Die App hat keine Nutzerkonten beim Entwickler, keine Werbung, kein Tracking und keine Analyse-Werkzeuge. Der Entwickler betreibt keine eigenen Server und erhält von der App keine Daten über dich. Daten gehen nur an die Dienste von Hyundai, die du selbst mit deinem Zugang nutzt. Voltbutler ist kein Angebot von Hyundai und steht in keiner Verbindung zu Hyundai Motor.<br>
+    <em>Voltbutler is an unofficial app for controlling your Hyundai through Hyundai's Bluelink service and, optionally, showing live data from a Bluetooth OBD adapter. The app has no developer-side accounts, no ads, no tracking and no analytics. The developer runs no servers and receives no data about you from the app. Data goes only to Hyundai's services, which you use with your own login. The app is not affiliated with Hyundai Motor.</em>
+  </div>
+
+  <div class="section">
+    <div class="section-label">1 · Verantwortlicher / Controller</div>
+    <h2>Wer ist verantwortlich?</h2>
+    <p>Verantwortlich im Sinne der Datenschutz-Grundverordnung (DSGVO) ist:</p>
+    <div class="contact-box">
+      <strong>Strommy-Tech</strong><br>
+      <span style="font-size:13px;color:var(--text-muted)">Inhaber: Simon Stromberg</span><br>
+      Rosenweg 9, 77963 Schwanau, Deutschland<br>
+      <a href="mailto:strommytech@gmail.com">strommytech@gmail.com</a>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section">
+    <div class="section-label">2 · Hyundai-Dienste / Hyundai services</div>
+    <h2>Was an Hyundai gesendet wird</h2>
+    <p>Zum Fernsteuern meldet sich die App mit deinem Bluelink-Benutzernamen und -Passwort bei den Diensten von Hyundai Europa an. Von dort holt sie die Fahrzeugliste und den Fahrzeugstatus (Ladestand, Reichweite, Klima, Verriegelung, 12-V-Batterie, Kilometerstand u. a.) und sendet deine Befehle (z. B. Klima, Ver- und Entriegeln, Vorkonditionierung, Laden) zusammen mit deiner PIN. Die App erzeugt eine zufällige Geräte-Kennung und meldet sie, wie die offizielle App, bei Hyundai an. Dabei sehen die Dienste von Hyundai technisch bedingt deine IP-Adresse.</p>
+    <ul class="service-list">
+      <li class="service-item"><div class="service-name">Hyundai Bluelink Europa</div><div class="service-desc"><b>Hosts:</b> idpconnect-eu.hyundai.com (Anmeldung), cci-api-eu.hyundai.com und gspa-ccs-eu.hyundai.com (Fahrzeugdaten und Befehle). <b>Gesendet:</b> Benutzername, Passwort, PIN, Geräte-Kennung, Befehle. <b>Zweck:</b> Fernsteuerung. Für diese Verarbeitung ist Hyundai verantwortlich, es gelten dessen Datenschutzhinweise.</div></li>
+    </ul>
+    <p>Im Demo-Modus (Benutzername „demo“) werden keine Daten gesendet.</p>
+    <p><em>The app signs in to Hyundai Europe with your own Bluelink login, reads your vehicle status and sends your commands together with your PIN. Hyundai is responsible for that processing. In demo mode nothing is sent.</em></p>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section">
+    <div class="section-label">3 · Auf dem Gerät / On the device</div>
+    <h2>Was nur auf deinem Gerät gespeichert wird</h2>
+    <ul>
+      <li>Anmeldedaten (Benutzername, Passwort, PIN, Sitzung) im verschlüsselten Speicher des Geräts (Android Keystore bzw. iOS Keychain), damit du dich nicht jedes Mal neu anmelden musst und die App im Hintergrund neu anmelden kann.</li>
+      <li>Einstellungen: Klima-Voreinstellungen, gewähltes Fahrzeug, gemerkter OBD-Adapter.</li>
+      <li>OBD-Messwerte: ein Verlauf der 12-V-Spannung und gemessene Ladeleistungen (Ladestand, Akkutemperatur, kW, deine Angabe zur Ladesäule), mit denen die Ladeprognose lernt. Du kannst sie unter „OBD-Adapter“ kopieren oder löschen.</li>
+      <li>Ein Debug-Protokoll im Arbeitsspeicher (höchstens 500 Einträge), das beim Beenden der App verschwindet. Passwörter, PIN und Token werden darin entfernt. Es verlässt das Gerät nur, wenn du es selbst kopierst und weitergibst.</li>
+    </ul>
+    <p><em>Login, settings and OBD measurements stay on your device (credentials in encrypted storage). The debug log lives in memory only and leaves the device only if you copy it yourself.</em></p>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section">
+    <div class="section-label">4 · Bluetooth und OBD / Bluetooth and OBD</div>
+    <h2>Bluetooth-Adapter und Live-Werte</h2>
+    <p>Für den optionalen OBD-Adapter nutzt die App Bluetooth (Android 12 und neuer: „Geräte in der Nähe“; Android 11 und älter verlangt Android dafür zusätzlich die Standort-Berechtigung; auf dem iPhone fragt iOS nach der Bluetooth-Berechtigung). Ein Standort wird nicht ermittelt oder gespeichert. Die App verbindet sich nur mit dem Adapter, den du auswählst, und liest Werte des Fahrzeugs. Diese Daten bleiben auf deinem Gerät.</p>
+    <p><em>Bluetooth is used only for the adapter you choose. No location is collected; the read-out stays on your device.</em></p>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section">
+    <div class="section-label">5 · Hintergrund, Benachrichtigungen, Android Auto / Background and Android Auto</div>
+    <h2>Dauerbetrieb und Anzeige im Auto</h2>
+    <p>Unter Android läuft die App während laufender Befehle, der Klima-Verlängerung und der OBD-Verbindung als Vordergrunddienst mit sichtbarer Benachrichtigung (Knopf „Trennen“) und hält das Gerät dafür wach. Auf dem iPhone arbeitet die App nur, solange sie geöffnet ist. Benachrichtigungen werden lokal erzeugt, es gibt keinen Push-Server des Entwicklers. Ist unter Android Android Auto verbunden, zeigt die App die OBD-Werte auf dem Auto-Display; die Anzeige läuft über Android Auto, die App sendet dabei nichts an den Entwickler.</p>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section">
+    <div class="section-label">6 · Rechtsgrundlagen / Legal Basis</div>
+    <h2>Rechtsgrundlagen</h2>
+    <ul>
+      <li><strong>Speichern auf deinem Gerät</strong>: § 25 Abs. 2 Nr. 2 TDDDG – unbedingt erforderlich, damit die App die von dir gewünschten Funktionen bereitstellen kann.</li>
+      <li><strong>Anmeldung und Abrufe bei Hyundai, Bluetooth-Werte</strong>: Art. 6 Abs. 1 lit. b DSGVO – zur Bereitstellung der Funktionen, die du nutzt.</li>
+    </ul>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section">
+    <div class="section-label">7 · Speicherdauer / Retention</div>
+    <h2>Wie lange Daten gespeichert werden</h2>
+    <p>Daten auf deinem Gerät bleiben, bis du sie änderst, löschst, dich abmeldest oder die App deinstallierst. Das Debug-Protokoll verschwindet beim Beenden der App. Der Entwickler speichert nichts.</p>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section">
+    <div class="section-label">8 · Deine Rechte / Your Rights</div>
+    <h2>Deine Rechte nach der DSGVO</h2>
+    <p>Du hast das Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21 DSGVO). Da der Entwickler keine Daten über dich hat, richtest du dich für Daten bei Hyundai an Hyundai; sonst wende dich an <a href="mailto:strommytech@gmail.com">strommytech@gmail.com</a>.</p>
+    <p>Du hast außerdem das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren (Art. 77 DSGVO). Eine automatisierte Entscheidungsfindung oder ein Profiling im Sinne von Art. 22 DSGVO findet nicht statt.</p>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section">
+    <div class="section-label">9 · Datensicherheit / Security</div>
+    <h2>Datensicherheit</h2>
+    <p>Alle Verbindungen zu Hyundai laufen verschlüsselt über HTTPS. Deine Zugangsdaten liegen im geschützten Speicherbereich des Geräts, auf den andere Apps nicht zugreifen können.</p>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section">
+    <div class="section-label">10 · Diese Webseite / This Website</div>
+    <h2>Diese Webseite</h2>
+    <p>Diese Seite wird über GitHub Pages bereitgestellt, einen Dienst von GitHub, Inc. Beim Aufruf verarbeitet GitHub technisch bedingt deine IP-Adresse, auch in den USA. Der Entwickler setzt keine Cookies und keine Analyse auf dieser Seite ein.</p>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section">
+    <div class="section-label">11 · Änderungen / Changes</div>
+    <h2>Änderungen dieser Erklärung</h2>
+    <p>Ändert sich die Datenverarbeitung der App, wird diese Erklärung angepasst. Das Datum der letzten Änderung steht oben.</p>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section">
+    <div class="section-label">12 · Kontakt / Contact</div>
+    <h2>Kontakt</h2>
+    <div class="contact-box">
+      <strong>Strommy-Tech</strong><br>
+      <span style="font-size:13px;color:var(--text-muted)">Inhaber: Simon Stromberg</span><br>
+      Rosenweg 9, 77963 Schwanau, Deutschland<br>
+      <a href="mailto:strommytech@gmail.com">strommytech@gmail.com</a><br>
+      <span style="font-size:13px;color:var(--text-muted)">Voltbutler · de.strommytech.voltbutler</span>
+    </div>
+  </div>
+
+</div>
+
+<div class="footer">
+  Voltbutler · © 2026 Strommy-Tech · <a href="mailto:strommytech@gmail.com">strommytech@gmail.com</a>
+</div>
+
+</body>
+</html>
